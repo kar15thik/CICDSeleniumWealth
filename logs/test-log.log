@@ -1,0 +1,170 @@
+2025-08-07 12:15:33,840 [main] INFO  utils.LoggerUtils - message
+2025-08-07 12:17:48,094 [main] INFO  utils.LoggerUtils - message
+2025-08-07 12:21:58,269 [main] INFO  utils.LoggerUtils - Test started: testLogin
+2025-08-07 12:34:53,572 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 12:34:59,013 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 12:34:59,029 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 12:34:59,172 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-07 12:34:59,185 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:19:28,490 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:19:36,631 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:19:36,651 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:19:36,794 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-07 15:19:36,812 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:24:04,377 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:24:10,647 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:24:10,673 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:24:10,707 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:25:42,281 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:25:47,853 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:25:47,872 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:25:47,913 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:29:21,711 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:29:28,447 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:29:28,464 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:29:28,612 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-07 15:29:28,624 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:38:22,742 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:38:33,272 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:38:33,286 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:38:33,471 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-07 15:38:33,484 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:53:24,900 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:53:32,988 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:53:33,004 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:53:33,202 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-07 15:53:33,217 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 15:56:44,748 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 15:56:53,384 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 15:56:53,404 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 15:56:53,774 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:29:25,690 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:29:32,729 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:29:32,742 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:29:33,056 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:38:30,449 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:38:35,546 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:38:35,562 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:38:35,600 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:39:30,204 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:39:35,790 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:39:35,811 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:39:35,849 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:40:04,593 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:40:10,255 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:40:10,268 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:40:10,305 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:41:40,370 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:41:46,621 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:41:46,644 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:41:46,896 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:42:33,276 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:42:38,660 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:42:38,675 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:42:38,914 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:45:01,020 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:45:06,540 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:45:06,553 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:45:06,779 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:50:55,722 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:51:01,577 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:51:01,597 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:51:01,838 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:52:01,929 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:52:07,971 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:52:07,987 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:52:08,228 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:52:44,747 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:52:50,122 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:52:50,137 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:52:50,412 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:53:30,504 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:53:37,004 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:53:37,026 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:53:37,250 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:54:50,242 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:54:55,537 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:54:55,554 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:54:55,767 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-07 16:55:54,964 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-07 16:56:00,698 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-07 16:56:00,714 [main] INFO  utils.LoggerUtils - sending input
+2025-08-07 16:56:00,953 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 00:23:08,269 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 00:23:15,495 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 00:23:15,516 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 00:23:15,767 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 00:24:03,120 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 00:24:07,907 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 00:24:07,924 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 00:24:08,061 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 00:24:08,083 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 00:26:45,783 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 00:26:51,210 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 00:26:51,225 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 00:26:51,352 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 00:26:51,370 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 12:12:26,198 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 12:12:33,416 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 12:12:33,439 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 12:12:33,574 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 12:12:33,593 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 12:36:35,802 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 12:36:42,453 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 12:38:44,981 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 12:38:48,510 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 12:40:43,917 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 12:40:55,623 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 12:40:55,639 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 12:40:55,843 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 12:40:55,863 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 12:41:13,987 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 12:41:23,890 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 12:41:23,911 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 12:41:24,078 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 12:41:24,109 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 14:58:58,323 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 14:59:12,997 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 14:59:13,036 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 14:59:13,306 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 14:59:13,360 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:05:12,036 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:05:34,710 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:05:34,749 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:05:35,065 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:05:35,104 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:08:11,756 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:08:20,341 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:08:20,379 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:08:20,679 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:08:20,725 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:08:53,867 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:09:01,307 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:09:01,346 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:09:01,569 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:09:01,612 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:10:36,644 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:10:52,147 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:10:52,196 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:10:52,499 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:10:52,536 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:25:41,615 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:25:50,115 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:25:50,141 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:25:50,335 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:25:50,357 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:26:10,641 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:26:17,224 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:26:17,266 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:26:17,477 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:26:17,516 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:35:35,796 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:35:43,507 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:35:43,548 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:35:43,774 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:35:43,808 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
+2025-08-11 15:50:09,566 [main] INFO  utils.LoggerUtils - ==== Test Setup ====
+2025-08-11 15:50:17,475 [main] INFO  utils.LoggerUtils - ==== Test Started: testLoginWithValidCreds ====
+2025-08-11 15:50:17,510 [main] INFO  utils.LoggerUtils - sending input
+2025-08-11 15:50:17,850 [main] INFO  utils.LoggerUtils - ==== Test Completed: testLoginWithValidCreds ====
+2025-08-11 15:50:17,890 [main] INFO  utils.LoggerUtils - ==== Test Teardown ====
